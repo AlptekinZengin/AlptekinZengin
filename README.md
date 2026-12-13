@@ -1,14 +1,14 @@
-### Merhaba, ben Alptekin 👋
+### Hi, I'm Alptekin 👋
 
-Karabük Üniversitesi'nde bulut bilişim okuyorum. Yapay zekâ araçları ve ajan akışlarıyla ürün geliştiriyorum.
+I study Cloud Computing at Karabük University. I build products with AI tools and agent workflows.
 
-**Öne çıkan projeler**
+**Featured projects**
 
-- **[Hindwick](https://hindwick.com):** Grafik, geçmiş mum denemesi ve alarmlar sunan piyasa izleme sitesi (kodu gizli)
+- **[Hindwick](https://hindwick.com):** A market tracking site with charts, bar replay and alerts (private code)
 
-  <img width="600" alt="Hindwick grafik ekranı" src="https://github.com/user-attachments/assets/f4af586b-ab0b-434c-a1cc-4347d9a44a77" />
+  <img width="600" alt="Hindwick chart screen" src="https://github.com/user-attachments/assets/f4af586b-ab0b-434c-a1cc-4347d9a44a77" />
 
-- **[LimitNotch](https://github.com/AlptekinZengin/LimitNotch):** Yapay zekâ kodlama limitlerini anlık gösteren Windows aracı
-- **[Fırsat Takvimi](https://github.com/AlptekinZengin/Firsat-Takvimi):** Üniversite öğrencileri için son başvuru tarihli fırsatlar
+- **[LimitNotch](https://github.com/AlptekinZengin/LimitNotch):** A Windows tool that shows AI coding limits in real time
+- **[Fırsat Takvimi (Opportunity Calendar)](https://github.com/AlptekinZengin/Firsat-Takvimi):** Opportunities for university students in Turkey, with deadlines
 
-**Kullandıklarım:** Python, TypeScript, React, Cloudflare, GitHub Actions
+**Tech:** Python, TypeScript, React, Cloudflare, GitHub Actions
